@@ -98,7 +98,7 @@ export default async function Home() {
                   className={`float group absolute block ${heroPlace[i]}`}
                 >
                   <span
-                    className="relative block aspect-[4/5] overflow-hidden rounded-[28px] shadow-float ring-1 ring-border transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="relative block aspect-square overflow-hidden rounded-[28px] shadow-float ring-1 ring-border transition-transform duration-500 ease-out group-hover:scale-105"
                     style={{ backgroundColor: categoryTone[p.category?.slug ?? ""] ?? "#dce7f0" }}
                   >
                     {p.images[0] ? (

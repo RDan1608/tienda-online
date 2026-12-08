@@ -107,7 +107,7 @@ export function ProductForm({
           <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
             {images.map((img, i) => (
               <li key={img.path} className="group relative">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-powder">
+                <div className="relative aspect-square overflow-hidden rounded-xl bg-powder">
                   <Image src={storageUrl(img.path)} alt={img.alt || `Foto ${i + 1}`} fill sizes="25vw" className="object-cover" />
                   {i === 0 && (
                     <span className="absolute left-2 top-2 rounded-full bg-navy px-2 py-0.5 text-[11px] text-ivory">
@@ -131,7 +131,7 @@ export function ProductForm({
               </li>
             ))}
             {Array.from({ length: uploading }, (_, i) => (
-              <li key={`up-${i}`} className="grid aspect-[4/5] place-items-center rounded-xl bg-powder/70">
+              <li key={`up-${i}`} className="grid aspect-square place-items-center rounded-xl bg-powder/70">
                 <LoaderCircle className="size-6 animate-spin text-steel" />
               </li>
             ))}
@@ -140,7 +140,7 @@ export function ProductForm({
                 <button
                   type="button"
                   onClick={() => fileRef.current?.click()}
-                  className="grid aspect-[4/5] w-full place-items-center rounded-xl border-2 border-dashed border-dusty text-muted transition hover:border-steel hover:text-navy"
+                  className="grid aspect-square w-full place-items-center rounded-xl border-2 border-dashed border-dusty text-muted transition hover:border-steel hover:text-navy"
                 >
                   <span className="flex flex-col items-center gap-1.5 text-sm">
                     <ImagePlus className="size-6" strokeWidth={1.5} /> Agregar

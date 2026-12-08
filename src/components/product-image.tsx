@@ -15,13 +15,13 @@ type Props = {
   className?: string;
 };
 
-/** Imagen 4:5 del producto, o un placeholder suave con el ícono de su categoría. */
+/** Imagen cuadrada del producto, o un placeholder suave con el ícono de su categoría. */
 export function ProductImage({ path, alt, categorySlug, sizes, priority, quality, className = "" }: Props) {
   // Solo las imágenes diferidas se funden al cargar; la principal (LCP) se muestra de inmediato.
   const [loaded, setLoaded] = useState(!!priority);
 
   return (
-    <div className={`relative aspect-[4/5] overflow-hidden rounded-[20px] bg-powder ${className}`}>
+    <div className={`relative aspect-square overflow-hidden rounded-[20px] bg-powder ${className}`}>
       {path ? (
         <Image
           src={storageUrl(path)}

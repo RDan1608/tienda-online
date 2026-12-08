@@ -97,7 +97,7 @@ export function Gallery({
 
       {/* escritorio: imagen principal con fundido cruzado + miniaturas */}
       <div className="hidden md:block">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-powder">
+        <div className="relative aspect-square overflow-hidden rounded-2xl bg-powder">
           {images.map((img, i) => (
             <Image
               key={img.path}

@@ -165,7 +165,7 @@ async function Related({ product }: { product: Parameters<typeof getRelated>[0] 
 function ProductFallback() {
   return (
     <div className="grid gap-8 md:grid-cols-2 md:gap-12" aria-hidden>
-      <div className="aspect-[4/5] shimmer rounded-2xl" />
+      <div className="aspect-square shimmer rounded-2xl" />
       <div className="space-y-4">
         <div className="h-3 w-24 shimmer rounded" />
         <div className="h-9 w-full shimmer rounded" />
