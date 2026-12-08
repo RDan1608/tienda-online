@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
+    // Sin optimizador de Vercel: el plan gratis solo da 5.000 transformaciones al mes y el catálogo
+    // las agota. Las fotos se sirven directo desde Supabase (ya se guardan livianas).
+    unoptimized: true,
     // AVIF primero (más liviano con la misma calidad); 90 para la foto grande del producto.
     formats: ["image/avif", "image/webp"],
     qualities: [75, 90],
